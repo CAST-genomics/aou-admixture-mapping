@@ -1,0 +1,7 @@
+*.swp
+*__pycache__*
+*.jar
+*/cromwell-executions/
+*pvcf_file_ids.txt
+logs/
+*_id/
